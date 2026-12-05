@@ -64,7 +64,7 @@ importers:
         version: 12.12.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       ai:
         specifier: ^5.0.105
-        version: 5.0.288(zod@4.1.13)
+        version: 5.0.296(zod@4.1.13)
       buffer-image-size:
         specifier: ^0.6.4
         version: 0.6.4
@@ -189,14 +189,14 @@ importers:
 
 packages:
 
-  '@ai-sdk/gateway@2.0.179':
-    resolution: {integrity: sha512-rj2a08k5ZmjQzJnhZGcuGNhUdJMqUxZlqM8P7ZY0QOx1Q7uSX94gx/cRzBaGYZuh84hOWiwhizsJXk8RIROoWQ==}
+  '@ai-sdk/gateway@2.0.187':
+    resolution: {integrity: sha512-ADqn8HgxR81hImddxmd+6U3tx3SexwNzpW3Qo2+jOXPzDfyuYtReV44CFX55qAt5K6Ss75TwS17wQ4YuOF5yfQ==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
 
-  '@ai-sdk/provider-utils@3.0.46':
-    resolution: {integrity: sha512-rR+mVZfYcED05F3f7eTDVg+8SGHHLxDn5Xcp71IpQkQVDFy7brgKBC8pbbi347vT4GJz3kXMSEuf6PXpJC1NFg==}
+  '@ai-sdk/provider-utils@3.0.48':
+    resolution: {integrity: sha512-pibs201e7/4fTHRUF/rUa5NKcbxbefRQl0Ujvd/EqLo6eA+IMzeBCrI2vVpusTcatSILKiZIjXX5gVXMPOoYUg==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -1849,8 +1849,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  ai@5.0.288:
-    resolution: {integrity: sha512-z/d7JQ+y2vzB3qmq692gaA1/WNnfkXzioojmTqzwJriL07C3L0f7lwh48+Tiv7/5EMNaEddJBofVSMLZxSFLzw==}
+  ai@5.0.296:
+    resolution: {integrity: sha512-s+sFI6rg/7AzejIv2K4WV2rh7G8Nnb2FG+6VBrWzJsal5bsvW0An2vO0X8cRH2YTXrxjJwBxh2Cf81rpVEwHJw==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -4113,14 +4113,14 @@ packages:
 
 snapshots:
 
-  '@ai-sdk/gateway@2.0.179(zod@4.1.13)':
+  '@ai-sdk/gateway@2.0.187(zod@4.1.13)':
     dependencies:
       '@ai-sdk/provider': 2.0.5
-      '@ai-sdk/provider-utils': 3.0.46(zod@4.1.13)
+      '@ai-sdk/provider-utils': 3.0.48(zod@4.1.13)
       '@vercel/oidc': 3.1.0
       zod: 4.1.13
 
-  '@ai-sdk/provider-utils@3.0.46(zod@4.1.13)':
+  '@ai-sdk/provider-utils@3.0.48(zod@4.1.13)':
     dependencies:
       '@ai-sdk/provider': 2.0.5
       '@standard-schema/spec': 1.1.0
@@ -5797,11 +5797,11 @@ snapshots:
 
   acorn@8.19.0: {}
 
-  ai@5.0.288(zod@4.1.13):
+  ai@5.0.296(zod@4.1.13):
     dependencies:
-      '@ai-sdk/gateway': 2.0.179(zod@4.1.13)
+      '@ai-sdk/gateway': 2.0.187(zod@4.1.13)
       '@ai-sdk/provider': 2.0.5
-      '@ai-sdk/provider-utils': 3.0.46(zod@4.1.13)
+      '@ai-sdk/provider-utils': 3.0.48(zod@4.1.13)
       '@opentelemetry/api': 1.9.0
       zod: 4.1.13
 
