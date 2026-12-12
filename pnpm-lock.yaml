@@ -64,7 +64,7 @@ importers:
         version: 12.12.1(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       ai:
         specifier: ^5.0.105
-        version: 5.0.296(zod@4.1.13)
+        version: 5.0.299(zod@4.1.13)
       buffer-image-size:
         specifier: ^0.6.4
         version: 0.6.4
@@ -189,8 +189,8 @@ importers:
 
 packages:
 
-  '@ai-sdk/gateway@2.0.187':
-    resolution: {integrity: sha512-ADqn8HgxR81hImddxmd+6U3tx3SexwNzpW3Qo2+jOXPzDfyuYtReV44CFX55qAt5K6Ss75TwS17wQ4YuOF5yfQ==}
+  '@ai-sdk/gateway@2.0.190':
+    resolution: {integrity: sha512-lJI3IBtU7PGGRFrVx7KaPJc0ZfCo/jgcXwbnegpt9DfFXRllOuOfjbhcACwExZBAaok33k/jlMY7bZK5DB/KeA==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -1851,8 +1851,8 @@ packages:
     engines: {node: '>=0.4.0'}
     hasBin: true
 
-  ai@5.0.296:
-    resolution: {integrity: sha512-s+sFI6rg/7AzejIv2K4WV2rh7G8Nnb2FG+6VBrWzJsal5bsvW0An2vO0X8cRH2YTXrxjJwBxh2Cf81rpVEwHJw==}
+  ai@5.0.299:
+    resolution: {integrity: sha512-dnUT1RsFruAkPyJXfRRzTM8rYmvOtI4DnkdhcWJgN6VLnmVLioeALPoOPnq8FyhLeIkRDtQhtFgpnjBf1XhFZA==}
     engines: {node: '>=18'}
     peerDependencies:
       zod: ^3.25.76 || ^4.1.8
@@ -4111,7 +4111,7 @@ packages:
 
 snapshots:
 
-  '@ai-sdk/gateway@2.0.187(zod@4.1.13)':
+  '@ai-sdk/gateway@2.0.190(zod@4.1.13)':
     dependencies:
       '@ai-sdk/provider': 2.0.5
       '@ai-sdk/provider-utils': 3.0.48(zod@4.1.13)
@@ -5791,9 +5791,9 @@ snapshots:
 
   acorn@8.19.0: {}
 
-  ai@5.0.296(zod@4.1.13):
+  ai@5.0.299(zod@4.1.13):
     dependencies:
-      '@ai-sdk/gateway': 2.0.187(zod@4.1.13)
+      '@ai-sdk/gateway': 2.0.190(zod@4.1.13)
       '@ai-sdk/provider': 2.0.5
       '@ai-sdk/provider-utils': 3.0.48(zod@4.1.13)
       '@opentelemetry/api': 1.9.0
