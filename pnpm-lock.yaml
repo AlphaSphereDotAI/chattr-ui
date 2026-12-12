@@ -82,7 +82,7 @@ importers:
         version: 8.6.0(react@19.3.1)
       jose:
         specifier: ^6.0.12
-        version: 6.3.0
+        version: 6.3.1
       livekit-client:
         specifier: ^2.22.2
         version: 2.26.2(@types/dom-mediacapture-record@1.0.22)
@@ -2888,8 +2888,8 @@ packages:
   jose@5.10.0:
     resolution: {integrity: sha512-s+3Al/p9g32Iq+oqXxkW//7jk2Vig6FF1CFqzVXoTUXt2qz89YWbL+OwS17NFYEvxC35n0FKeGO2LGYSxeM2Gg==}
 
-  jose@6.3.0:
-    resolution: {integrity: sha512-LlJZRLi7aBKfJWPFaikQ28HrxWWDU6a0j6zW0L/N+4rpZ5zdTWuf6QlBwGlsJufZuh/rajqt1Hx4JIZ6LaSqFg==}
+  jose@6.3.1:
+    resolution: {integrity: sha512-mk93iX+xGxYGLrE4ClUZQ7ejfBIr6BO8ZZJ0/sFHlMAA1lJJRkVTN1eOOf+OWHvX6d0yEAixxyPOE7P6oZhOEg==}
 
   js-tokens@4.0.0:
     resolution: {integrity: sha512-RdJUflcE3cUzKiMqQgsCu06FPu9UdIJO0beYbPhHN4k6apgJtifcoCtT9bcxOpYBtpD2kCM6Sbzg4CausW/PKQ==}
@@ -4428,7 +4428,7 @@ snapshots:
       '@livekit/components-core': 0.12.17(livekit-client@2.26.2(@types/dom-mediacapture-record@1.0.22))(tslib@2.9.1)
       clsx: 2.1.1
       events: 3.3.0
-      jose: 6.3.0
+      jose: 6.3.1
       livekit-client: 2.26.2(@types/dom-mediacapture-record@1.0.22)
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -7085,7 +7085,7 @@ snapshots:
 
   jose@5.10.0: {}
 
-  jose@6.3.0: {}
+  jose@6.3.1: {}
 
   js-tokens@4.0.0: {}
 
@@ -7195,7 +7195,7 @@ snapshots:
       '@types/dom-mediacapture-record': 1.0.22
       '@types/sdp-transform': 2.15.0
       events: 3.3.0
-      jose: 6.3.0
+      jose: 6.3.1
       loglevel: 1.9.2
       machina: 7.0.1
       sdp-transform: 2.15.0
